@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Góc ảnh &amp; Kết nối | Phạm Quang Huy</title>
+  <meta name="description" content="Góc ảnh kỷ niệm trường học, đội bóng, dự định sắp tới và thông tin kết nối của Phạm Quang Huy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="vendor/aos/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ================= THANH ĐIỀU HƯỚNG ================= -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand site-brand" href="index.html">Quang Huy<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Mở menu">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="truong-hoc.html">Trường cũ</a></li>
+          <li class="nav-item"><a class="nav-link" href="so-thich.html">Sở thích</a></li>
+          <li class="nav-item"><a class="nav-link" href="the-thao.html">Đá bóng</a></li>
+          <li class="nav-item"><a class="nav-link active" href="lien-he.html">Góc ảnh &amp; Kết nối</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= MỞ ĐẦU TRANG GÓC ẢNH & KẾT NỐI ================= -->
+    <section class="page-intro">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">Lưu giữ &amp; Kết nối</span>
+            <h1>Góc ảnh kỷ niệm, vài dự định &amp; <em>thông tin liên lạc</em></h1>
+            <p class="section-desc mb-0">
+              Trang cuối này là nơi mình gom lại những bức ảnh kỷ niệm từ ba ngôi trường cũ ở Đồng Hòa,
+              đội bóng anh em hay đá cùng đôi dòng về kế hoạch sắp tới và mấy kênh quen thuộc để bạn bè dễ kết nối.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <figure class="photo-frame mb-0">
+              <img src="images/football-team-group.jpg" alt="Tập thể anh em đội bóng chụp ảnh kỷ niệm sau trận đấu" style="height: 310px;">
+              <figcaption class="photo-caption">Anh em đội bóng chụp kỷ niệm sau một trận giao hữu cuối tuần</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GÓC ẢNH THẬT (MỞ BOOTSTRAP MODAL PHÓNG TO) ================= -->
+    <section class="section-pad section-cream">
+      <div class="container">
+        <div class="row mb-4" data-aos="fade-up">
+          <div class="col-lg-7">
+            <span class="eyebrow">Thư viện ảnh thật</span>
+            <h2 class="section-title">Những khung hình đáng nhớ</h2>
+            <p class="section-desc mb-0">Bấm vào từng bức ảnh để xem ở kích thước lớn hơn.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/truong-thpt-dong-hoa.jpg" data-caption="Toàn cảnh sân Trường THPT Đồng Hòa — Kiến An, Hải Phòng">
+              <div class="gallery-thumb">
+                <img src="images/truong-thpt-dong-hoa.jpg" alt="Trường THPT Đồng Hòa">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Trường THPT Đồng Hòa</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/truong-thcs-dong-hoa.jpg" data-caption="Khuôn viên Trường THCS Đồng Hòa — 147 đường Đồng Hòa">
+              <div class="gallery-thumb">
+                <img src="images/truong-thcs-dong-hoa.jpg" alt="Trường THCS Đồng Hòa">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Trường THCS Đồng Hòa</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/truong-tieu-hoc-dong-hoa.jpg" data-caption="Cổng Trường Tiểu học Đồng Hòa — Đống Khê 1, Kiến An">
+              <div class="gallery-thumb">
+                <img src="images/truong-tieu-hoc-dong-hoa.jpg" alt="Trường Tiểu học Đồng Hòa">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Trường Tiểu học Đồng Hòa</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/football-team-day.jpg" data-caption="Đội bóng áo xanh rêu chụp kỷ niệm trên sân cỏ ban ngày">
+              <div class="gallery-thumb">
+                <img src="images/football-team-day.jpg" alt="Đội bóng đá giao hữu ban ngày">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Đội bóng đá giao hữu ban ngày</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/football-team-night.jpg" data-caption="Trận bóng tối dưới ánh đèn sân cỏ nhân tạo cùng anh em">
+              <div class="gallery-thumb">
+                <img src="images/football-team-night.jpg" alt="Đội bóng buổi tối dưới ánh đèn sân">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Trận bóng tối cùng anh em</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <figure class="gallery-card mb-0" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="images/so-thich-game.jpg" data-caption="Góc giải trí chơi game sau những giờ học tập căng thẳng">
+              <div class="gallery-thumb">
+                <img src="images/so-thich-game.jpg" alt="Tay cầm chơi game giải trí">
+              </div>
+              <figcaption class="photo-caption fst-normal fw-semibold text-dark pt-2">Góc giải trí chơi game</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DỰ ĐỊNH CÁ NHÂN ================= -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="row mb-4" data-aos="fade-up">
+          <div class="col-lg-7">
+            <span class="eyebrow">Dự định cá nhân</span>
+            <h2 class="section-title">Mấy mục tiêu mình đang cố gắng</h2>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <article class="paper-card">
+              <span class="stage-badge mb-2">Trước mắt</span>
+              <h3 class="h5 mb-2">Học chắc môn chuyên ngành</h3>
+              <p class="text-secondary small mb-0">
+                Hoàn thành tốt các môn học ở lớp CNTT3.K24, đặc biệt là mảng thiết kế và lập trình web để nắm vững kiến thức nền.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="paper-card">
+              <span class="stage-badge mb-2" style="background: var(--mau-nhan-nhat); color: var(--mau-nhan);">Năm 2026 – 2027</span>
+              <h3 class="h5 mb-2">Đi thực tập và làm sản phẩm thật</h3>
+              <p class="text-secondary small mb-0">
+                Tích lũy thêm kinh nghiệm từ các dự án nhỏ, rèn cách làm việc nhóm và chuẩn bị thật kỹ cho đợt tốt nghiệp.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="paper-card">
+              <span class="stage-badge uni mb-2">Lâu dài</span>
+              <h3 class="h5 mb-2">Công việc ổn định &amp; giữ sức khỏe</h3>
+              <p class="text-secondary small mb-0">
+                Ra trường làm đúng nghề CNTT mình chọn và dù bận rộn thế nào vẫn giữ thói quen ra sân đá bóng mỗi tuần.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HỎI NHANH ĐÁP GỌN (ACCORDION) & KẾT NỐI TRỰC TIẾP ================= -->
+    <section class="section-pad section-cream">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6" data-aos="fade-up">
+            <span class="eyebrow">Trò chuyện nhanh</span>
+            <h2 class="section-title mb-4">Vài câu hỏi mọi người hay hỏi</h2>
+
+            <div class="accordion warm-accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    Huy thường đá bóng vào hôm nào?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Mình hay đá vào chiều tối thứ 3 với anh em lớp CNTT3.K24 và chiều thứ 7 cùng đội áo xanh rêu ở khu Kiến An. Nếu đội bạn thiếu người cứ ới mình nhé.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Ngoài đá bóng ra Huy hay chơi những game gì?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Tối xong bài tập mình hay rủ bạn bè đá FC Online, làm vài trận Liên Minh / Liên Quân hoặc thỉnh thoảng cuối tuần đá PES cùng anh em cho vui.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Vì sao Huy chọn học ngành Công nghệ Thông tin?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Từ hồi học cấp 3 ở THPT Đồng Hòa mình đã khá thích mấy tiết thực hành máy tính nên quyết định thi vào Khoa CNTT — Trường Đại học Hải Phòng luôn.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <span class="eyebrow">Kết nối trực tiếp</span>
+            <h2 class="section-title mb-4">Tìm thấy mình ở đâu?</h2>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="connect-tile">
+                  <span class="icon-circle music mb-3"><i class="bi bi-envelope"></i></span>
+                  <h3 class="h6 mb-1">Email cá nhân</h3>
+                  <p class="small text-secondary mb-3">quanghuy.cntt@example.com</p>
+                  <button type="button" class="pill-filter py-1 px-3 small" id="copyEmailBtn" data-email="quanghuy.cntt@example.com">
+                    <i class="bi bi-copy me-1"></i>Sao chép email
+                  </button>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="connect-tile">
+                  <span class="icon-circle sport mb-3"><i class="bi bi-geo-alt"></i></span>
+                  <h3 class="h6 mb-1">Khu vực sinh sống</h3>
+                  <p class="small text-secondary mb-0">Đồng Hòa, Kiến An, Thành phố Hải Phòng — gần cả ba trường cũ và sân bóng quen.</p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="connect-tile">
+                  <span class="icon-circle mb-3"><i class="bi bi-mortarboard"></i></span>
+                  <h3 class="h6 mb-1">Trường &amp; Lớp</h3>
+                  <p class="small text-secondary mb-0">Lớp CNTT3.K24 (MSSV: 233148201164) — Khoa CNTT, Trường Đại học Hải Phòng.</p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="connect-tile">
+                  <span class="icon-circle music mb-3"><i class="bi bi-controller"></i></span>
+                  <h3 class="h6 mb-1">Giao lưu bạn bè</h3>
+                  <p class="small text-secondary mb-0">Rất sẵn lòng giao lưu đá bóng sân 7, lập team chơi game buổi tối hoặc trao đổi bài học CNTT.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= BOOTSTRAP MODAL XEM ẢNH LỚN ================= -->
+  <div class="modal fade" id="photoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 bg-transparent">
+        <div class="text-end mb-2">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <img id="modalPhotoImg" src="" alt="Ảnh phóng to" class="img-fluid rounded-4 shadow">
+        <p id="modalPhotoCaption" class="text-center text-white font-serif fst-italic mt-3 mb-0"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CHÂN TRANG ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="site-brand d-inline-block mb-2" href="index.html">Quang Huy<span class="brand-dot">.</span></a>
+          <p class="small mb-0" style="max-width: 340px;">
+            Trang cá nhân của Phạm Quang Huy (CNTT3.K24 — Trường Đại học Hải Phòng). Nơi lưu lại đôi điều về trường cũ, đá bóng và chơi game.
+          </p>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <h3 class="footer-heading">Các trang</h3>
+          <ul class="list-unstyled footer-list mb-0">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="truong-hoc.html">Trường cũ</a></li>
+            <li><a href="so-thich.html">Sở thích</a></li>
+            <li><a href="the-thao.html">Đá bóng</a></li>
+            <li><a href="lien-he.html">Góc ảnh &amp; Kết nối</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h3 class="footer-heading">Thông tin</h3>
+          <ul class="list-unstyled footer-list mb-0">
+            <li><i class="bi bi-geo-alt me-2"></i>Đồng Hòa, Kiến An, Hải Phòng</li>
+            <li><i class="bi bi-mortarboard me-2"></i>Khoa CNTT — ĐH Hải Phòng</li>
+            <li><i class="bi bi-envelope me-2"></i>quanghuy.cntt@example.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+        <span>&copy; 2026 Phạm Quang Huy.</span>
+        <span>Kiến An, Hải Phòng</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Lên đầu trang">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="vendor/aos/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
